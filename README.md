@@ -25,6 +25,11 @@ exits non-zero if the peak differs from brute force. ASAN/UBSAN clean.
 The author's 8-core run reported 157.3x (beta 6) and 267.1x (beta 10); the
 speedups differ by core count and scheduling, the errors are identical.
 
+Re-run later on the same machine: peak error 0.00 m, Bayes error 43.76 m (beta 6)
+and 38.25 m (beta 10), `BF_Vox = XP_Vox = True = 618293`, chunk fractions
+0.99% / 0.70% -- all identical to the table. Speedups moved with load
+(51.0x / 133.1x in that run).
+
 ## What is exact and what is not
 
 - **Exact**: the peak voxel. It is the same as full brute force.
